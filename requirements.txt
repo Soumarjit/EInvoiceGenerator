@@ -1,0 +1,5 @@
+openpyxl>=3.1
+customtkinter>=5.2
+websocket-client>=1.6
+# only needed to build the .exe:
+pyinstaller>=6.0
